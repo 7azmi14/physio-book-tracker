@@ -25,6 +25,85 @@
       "score": 3,
       "watchlist_short_title": null
     },
+    "doi:10.2471/b09890": {
+      "first_seen": "2026-11-01",
+      "is_new_edition": false,
+      "matched_keywords": [
+        "paediatric"
+      ],
+      "record": {
+        "authors": [
+          "World Health Organization"
+        ],
+        "description": null,
+        "doi": "10.2471/b09890",
+        "edition": null,
+        "isbn13": null,
+        "published_date": "2026-10-20",
+        "publisher": "World Health Organization",
+        "source": "crossref",
+        "subjects": [],
+        "subtitle": null,
+        "title": "Regional Workshop on Strengthening Paediatric Medicines Ecosystems in the ASEAN Region: report of a WHO meeting, Kuala Lumpur, Malaysia, 11\u201313 May 2026",
+        "url": "https://doi.org/10.2471/b09890"
+      },
+      "score": 3,
+      "watchlist_short_title": null
+    },
+    "doi:10.57598/r428c": {
+      "first_seen": "2026-11-01",
+      "is_new_edition": false,
+      "matched_keywords": [
+        "paediatric"
+      ],
+      "record": {
+        "authors": [
+          "Julie Paradis",
+          "Claudia Sch\u00f6nborn",
+          "Caroline Obyn",
+          "Charline Maertens de Noordhout",
+          "Irina Cleemput"
+        ],
+        "description": null,
+        "doi": "10.57598/r428c",
+        "edition": 1,
+        "isbn13": null,
+        "published_date": "2026-10-22",
+        "publisher": "Belgian Health Care Knowledge Centre (KCE)",
+        "source": "crossref",
+        "subjects": [],
+        "subtitle": null,
+        "title": "Paediatric NEED Assessment Framework 2026",
+        "url": "https://doi.org/10.57598/r428c"
+      },
+      "score": 3,
+      "watchlist_short_title": null
+    },
+    "doi:10.57598/r428s1": {
+      "first_seen": "2026-11-01",
+      "is_new_edition": false,
+      "matched_keywords": [
+        "paediatric"
+      ],
+      "record": {
+        "authors": [
+          "Belgian Health Care Knowledge Centre (KCE)"
+        ],
+        "description": null,
+        "doi": "10.57598/r428s1",
+        "edition": 1,
+        "isbn13": null,
+        "published_date": "2026-10-22",
+        "publisher": "Belgian Health Care Knowledge Centre (KCE)",
+        "source": "crossref",
+        "subjects": [],
+        "subtitle": "Supplement 1: Declarations of Interests",
+        "title": "Paediatric NEED Assessment Framework 2026",
+        "url": "https://doi.org/10.57598/r428s1"
+      },
+      "score": 3,
+      "watchlist_short_title": null
+    },
     "isbn13:9780198854166": {
       "first_seen": "2026-08-10",
       "is_new_edition": false,
@@ -255,6 +334,31 @@
         "subtitle": "Practices, Innovations, and Future Directions",
         "title": "The Routledge International Handbook of Neurocognitive Rehabilitation",
         "url": "https://doi.org/10.4324/9781003646662"
+      },
+      "score": 3,
+      "watchlist_short_title": null
+    },
+    "isbn13:9781003680468": {
+      "first_seen": "2026-11-01",
+      "is_new_edition": false,
+      "matched_keywords": [
+        "rehabilitation"
+      ],
+      "record": {
+        "authors": [
+          "Christian Salas"
+        ],
+        "description": null,
+        "doi": "10.4324/9781003680468",
+        "edition": 1,
+        "isbn13": "9781003680468",
+        "published_date": "2026-10-27",
+        "publisher": "Routledge",
+        "source": "crossref",
+        "subjects": [],
+        "subtitle": "Volume I Beginnings",
+        "title": "Interviewing Neuropsychological Rehabilitation",
+        "url": "https://doi.org/10.4324/9781003680468"
       },
       "score": 3,
       "watchlist_short_title": null

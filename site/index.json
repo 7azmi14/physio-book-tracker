@@ -1,5 +1,45 @@
 [
   {
+    "id": "isbn13:9781003680468",
+    "title": "Interviewing Neuropsychological Rehabilitation: Volume I Beginnings",
+    "authors": "Christian Salas",
+    "year": "2026",
+    "doi": "10.4324/9781003680468",
+    "url": "https://physio-book-tracker.pages.dev/books/16cadc72b923ec8a.html",
+    "summary": "",
+    "is_new_edition": false
+  },
+  {
+    "id": "doi:10.57598/r428s1",
+    "title": "Paediatric NEED Assessment Framework 2026: Supplement 1: Declarations of Interests",
+    "authors": "Belgian Health Care Knowledge Centre (KCE)",
+    "year": "2026",
+    "doi": "10.57598/r428s1",
+    "url": "https://physio-book-tracker.pages.dev/books/0a39c44b24e0f56c.html",
+    "summary": "",
+    "is_new_edition": false
+  },
+  {
+    "id": "doi:10.57598/r428c",
+    "title": "Paediatric NEED Assessment Framework 2026",
+    "authors": "Julie Paradis, Claudia Sch\u00f6nborn, Caroline Obyn, Charline Maertens de Noordhout, Irina Cleemput",
+    "year": "2026",
+    "doi": "10.57598/r428c",
+    "url": "https://physio-book-tracker.pages.dev/books/9ae311b838f6f409.html",
+    "summary": "",
+    "is_new_edition": false
+  },
+  {
+    "id": "doi:10.2471/b09890",
+    "title": "Regional Workshop on Strengthening Paediatric Medicines Ecosystems in the ASEAN Region: report of a WHO meeting, Kuala Lumpur, Malaysia, 11\u201313 May 2026",
+    "authors": "World Health Organization",
+    "year": "2026",
+    "doi": "10.2471/b09890",
+    "url": "https://physio-book-tracker.pages.dev/books/bc4a4a34287bc39c.html",
+    "summary": "",
+    "is_new_edition": false
+  },
+  {
     "id": "isbn13:9781761000003",
     "title": "Clinical Sports Medicine: Medicine of Exercise, 6th Edition",
     "authors": "Peter Brukner, Karim Khan",

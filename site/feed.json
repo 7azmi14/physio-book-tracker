@@ -5,6 +5,46 @@
   "feed_url": "https://physio-book-tracker.pages.dev/feed.json",
   "items": [
     {
+      "id": "isbn13:9781003680468",
+      "url": "https://physio-book-tracker.pages.dev/books/16cadc72b923ec8a.html",
+      "title": "Interviewing Neuropsychological Rehabilitation: Volume I Beginnings",
+      "content_text": "Christian Salas \u2014 Routledge",
+      "date_published": "2026-11-01T00:00:00Z",
+      "tags": [
+        "general"
+      ]
+    },
+    {
+      "id": "doi:10.57598/r428s1",
+      "url": "https://physio-book-tracker.pages.dev/books/0a39c44b24e0f56c.html",
+      "title": "Paediatric NEED Assessment Framework 2026: Supplement 1: Declarations of Interests",
+      "content_text": "Belgian Health Care Knowledge Centre (KCE) \u2014 Belgian Health Care Knowledge Centre (KCE)",
+      "date_published": "2026-11-01T00:00:00Z",
+      "tags": [
+        "paediatric"
+      ]
+    },
+    {
+      "id": "doi:10.57598/r428c",
+      "url": "https://physio-book-tracker.pages.dev/books/9ae311b838f6f409.html",
+      "title": "Paediatric NEED Assessment Framework 2026",
+      "content_text": "Julie Paradis, Claudia Sch\u00f6nborn, Caroline Obyn, Charline Maertens de Noordhout, Irina Cleemput \u2014 Belgian Health Care Knowledge Centre (KCE)",
+      "date_published": "2026-11-01T00:00:00Z",
+      "tags": [
+        "paediatric"
+      ]
+    },
+    {
+      "id": "doi:10.2471/b09890",
+      "url": "https://physio-book-tracker.pages.dev/books/bc4a4a34287bc39c.html",
+      "title": "Regional Workshop on Strengthening Paediatric Medicines Ecosystems in the ASEAN Region: report of a WHO meeting, Kuala Lumpur, Malaysia, 11\u201313 May 2026",
+      "content_text": "World Health Organization \u2014 World Health Organization",
+      "date_published": "2026-11-01T00:00:00Z",
+      "tags": [
+        "paediatric"
+      ]
+    },
+    {
       "id": "isbn13:9781761000003",
       "url": "https://physio-book-tracker.pages.dev/books/bfc9c710cf68fef5.html",
       "title": "Clinical Sports Medicine: Medicine of Exercise, 6th Edition",
