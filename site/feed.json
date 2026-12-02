@@ -5,6 +5,46 @@
   "feed_url": "https://physio-book-tracker.pages.dev/feed.json",
   "items": [
     {
+      "id": "isbn13:9781003582328",
+      "url": "https://physio-book-tracker.pages.dev/books/d01fecb4bb8dcc14.html",
+      "title": "Rebuilding Wellbeing After Acquired Brain Injury: A Systems-Informed Positive Psychotherapy Approach to Neurorehabilitation",
+      "content_text": "Zoe Fisher, Lowri Wilkie, Kelly Davies, Andrew Kemp \u2014 Routledge",
+      "date_published": "2026-12-02T00:00:00Z",
+      "tags": [
+        "neurorehabilitation"
+      ]
+    },
+    {
+      "id": "isbn13:9781003529958",
+      "url": "https://physio-book-tracker.pages.dev/books/5751a42f00fd0a06.html",
+      "title": "Supporting the Rehabilitation of Neurodivergent Offenders: The Support Change Project",
+      "content_text": "Tanya Banfield \u2014 Routledge",
+      "date_published": "2026-12-02T00:00:00Z",
+      "tags": [
+        "general"
+      ]
+    },
+    {
+      "id": "isbn13:9789465153025",
+      "url": "https://physio-book-tracker.pages.dev/books/cb61da62a36740f8.html",
+      "title": "Paediatric Pneumonia in Indonesia",
+      "content_text": "Vincentia Rizke Ciptaningtyas \u2014 Radboud University Press",
+      "date_published": "2026-12-02T00:00:00Z",
+      "tags": [
+        "paediatric"
+      ]
+    },
+    {
+      "id": "isbn13:9783989241770",
+      "url": "https://physio-book-tracker.pages.dev/books/22ab72696b917dca.html",
+      "title": "Program for developing the psychological competence of future physical rehabilitation specialists: Methodological recommendations",
+      "content_text": "V. O. Baltian \u2014 Scientific, World-Net, Akhat, AV",
+      "date_published": "2026-12-02T00:00:00Z",
+      "tags": [
+        "general"
+      ]
+    },
+    {
       "id": "isbn13:9781003680468",
       "url": "https://physio-book-tracker.pages.dev/books/16cadc72b923ec8a.html",
       "title": "Interviewing Neuropsychological Rehabilitation: Volume I Beginnings",
@@ -15,20 +55,20 @@
       ]
     },
     {
-      "id": "doi:10.57598/r428s1",
-      "url": "https://physio-book-tracker.pages.dev/books/0a39c44b24e0f56c.html",
-      "title": "Paediatric NEED Assessment Framework 2026: Supplement 1: Declarations of Interests",
-      "content_text": "Belgian Health Care Knowledge Centre (KCE) \u2014 Belgian Health Care Knowledge Centre (KCE)",
+      "id": "doi:10.57598/r428c",
+      "url": "https://physio-book-tracker.pages.dev/books/9ae311b838f6f409.html",
+      "title": "Paediatric NEED Assessment Framework 2026",
+      "content_text": "Julie Paradis, Claudia Sch\u00f6nborn, Caroline Obyn, Charline Maertens de Noordhout, Irina Cleemput \u2014 Belgian Health Care Knowledge Centre (KCE)",
       "date_published": "2026-11-01T00:00:00Z",
       "tags": [
         "paediatric"
       ]
     },
     {
-      "id": "doi:10.57598/r428c",
-      "url": "https://physio-book-tracker.pages.dev/books/9ae311b838f6f409.html",
-      "title": "Paediatric NEED Assessment Framework 2026",
-      "content_text": "Julie Paradis, Claudia Sch\u00f6nborn, Caroline Obyn, Charline Maertens de Noordhout, Irina Cleemput \u2014 Belgian Health Care Knowledge Centre (KCE)",
+      "id": "doi:10.57598/r428s1",
+      "url": "https://physio-book-tracker.pages.dev/books/0a39c44b24e0f56c.html",
+      "title": "Paediatric NEED Assessment Framework 2026: Supplement 1: Declarations of Interests",
+      "content_text": "Belgian Health Care Knowledge Centre (KCE) \u2014 Belgian Health Care Knowledge Centre (KCE)",
       "date_published": "2026-11-01T00:00:00Z",
       "tags": [
         "paediatric"

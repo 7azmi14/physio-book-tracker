@@ -181,6 +181,60 @@
       "score": 3,
       "watchlist_short_title": null
     },
+    "isbn13:9781003529958": {
+      "first_seen": "2026-12-02",
+      "is_new_edition": false,
+      "matched_keywords": [
+        "rehabilitation"
+      ],
+      "record": {
+        "authors": [
+          "Tanya Banfield"
+        ],
+        "description": null,
+        "doi": "10.4324/9781003529958",
+        "edition": 1,
+        "isbn13": "9781003529958",
+        "published_date": "2026-11-11",
+        "publisher": "Routledge",
+        "source": "crossref",
+        "subjects": [],
+        "subtitle": "The Support Change Project",
+        "title": "Supporting the Rehabilitation of Neurodivergent Offenders",
+        "url": "https://doi.org/10.4324/9781003529958"
+      },
+      "score": 3,
+      "watchlist_short_title": null
+    },
+    "isbn13:9781003582328": {
+      "first_seen": "2026-12-02",
+      "is_new_edition": false,
+      "matched_keywords": [
+        "rehabilitation",
+        "neurorehabilitation"
+      ],
+      "record": {
+        "authors": [
+          "Zoe Fisher",
+          "Lowri Wilkie",
+          "Kelly Davies",
+          "Andrew Kemp"
+        ],
+        "description": null,
+        "doi": "10.4324/9781003582328",
+        "edition": 1,
+        "isbn13": "9781003582328",
+        "published_date": "2026-11-20",
+        "publisher": "Routledge",
+        "source": "crossref",
+        "subjects": [],
+        "subtitle": "A Systems-Informed Positive Psychotherapy Approach to Neurorehabilitation",
+        "title": "Rebuilding Wellbeing After Acquired Brain Injury",
+        "url": "https://doi.org/10.4324/9781003582328"
+      },
+      "score": 4,
+      "watchlist_short_title": null
+    },
     "isbn13:9781003588955": {
       "first_seen": "2026-08-13",
       "is_new_edition": false,
@@ -561,6 +615,31 @@
       "score": 3,
       "watchlist_short_title": null
     },
+    "isbn13:9783989241770": {
+      "first_seen": "2026-12-02",
+      "is_new_edition": false,
+      "matched_keywords": [
+        "rehabilitation"
+      ],
+      "record": {
+        "authors": [
+          "V. O. Baltian"
+        ],
+        "description": "<jats:p>The methodological recommendations highlight the theoretical and methodological principles of developing psychological competence of future physical rehabilitation specialists, present a program for its development, a structural and functional model of implementation, methodological recommendations for organizing and conducting classes, as well as educational and methodological support for the program. The publication is addressed to scientific and pedagogical workers, teachers of higher education institutions, practical psychologists, applicants for higher education in healthcare specialties and everyone who is interested in issues of psychological support for the professional training of future specialists.</jats:p>",
+        "doi": "10.30890/978-3-98924-177-0.2026",
+        "edition": null,
+        "isbn13": "9783989241770",
+        "published_date": "2026-10-20",
+        "publisher": "Scientific, World-Net, Akhat, AV",
+        "source": "crossref",
+        "subjects": [],
+        "subtitle": "Methodological recommendations",
+        "title": "Program for developing the psychological competence of future physical rehabilitation specialists",
+        "url": "https://doi.org/10.30890/978-3-98924-177-0.2026"
+      },
+      "score": 4,
+      "watchlist_short_title": null
+    },
     "isbn13:9788055723341": {
       "first_seen": "2026-08-10",
       "is_new_edition": false,
@@ -669,6 +748,31 @@
         "url": "https://doi.org/10.70593/978-93-7185-790-1"
       },
       "score": 3,
+      "watchlist_short_title": null
+    },
+    "isbn13:9789465153025": {
+      "first_seen": "2026-12-02",
+      "is_new_edition": false,
+      "matched_keywords": [
+        "paediatric"
+      ],
+      "record": {
+        "authors": [
+          "Vincentia Rizke Ciptaningtyas"
+        ],
+        "description": "<jats:p>Despite the availability of vaccines and established diagnostic and treatment guidelines, the persistent burden of paediatric lower respiratory tract infections (LRTIs) in Indonesia underscores the need for context-specific evidence to inform and strengthen clinical practice and policymaking. Accordingly, this thesis aims to address key knowledge gaps regarding the burden and aetiology, clinical management, and parental perspectives on paediatric pneumonia in Indonesia. It integrates microbiological, clinical, and socio-behavioural perspectives guided by Blum\u2019s force field paradigm and examines the environmental (microbiological) determinants, behavioural (parental) perspectives, and healthcare service measures.</jats:p>",
+        "doi": "10.54195/9789465153025",
+        "edition": null,
+        "isbn13": "9789465153025",
+        "published_date": "2026-11-02",
+        "publisher": "Radboud University Press",
+        "source": "crossref",
+        "subjects": [],
+        "subtitle": null,
+        "title": "Paediatric Pneumonia in Indonesia",
+        "url": "https://doi.org/10.54195/9789465153025"
+      },
+      "score": 4,
       "watchlist_short_title": null
     },
     "isbn13:9789617183955": {

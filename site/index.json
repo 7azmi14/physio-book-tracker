@@ -1,21 +1,41 @@
 [
   {
+    "id": "isbn13:9781003582328",
+    "title": "Rebuilding Wellbeing After Acquired Brain Injury: A Systems-Informed Positive Psychotherapy Approach to Neurorehabilitation",
+    "authors": "Zoe Fisher, Lowri Wilkie, Kelly Davies, Andrew Kemp",
+    "year": "2026",
+    "doi": "10.4324/9781003582328",
+    "url": "https://physio-book-tracker.pages.dev/books/d01fecb4bb8dcc14.html",
+    "summary": "",
+    "is_new_edition": false
+  },
+  {
+    "id": "isbn13:9781003529958",
+    "title": "Supporting the Rehabilitation of Neurodivergent Offenders: The Support Change Project",
+    "authors": "Tanya Banfield",
+    "year": "2026",
+    "doi": "10.4324/9781003529958",
+    "url": "https://physio-book-tracker.pages.dev/books/5751a42f00fd0a06.html",
+    "summary": "",
+    "is_new_edition": false
+  },
+  {
+    "id": "isbn13:9789465153025",
+    "title": "Paediatric Pneumonia in Indonesia",
+    "authors": "Vincentia Rizke Ciptaningtyas",
+    "year": "2026",
+    "doi": "10.54195/9789465153025",
+    "url": "https://physio-book-tracker.pages.dev/books/cb61da62a36740f8.html",
+    "summary": "<jats:p>Despite the availability of vaccines and established diagnostic and treatment guidelines, the persistent burden of paediatric lower respiratory tract infections (LRTIs) in Indonesia underscores the need for context-specific evidence to inform and strengthen clinical practice and policymaking\u2026",
+    "is_new_edition": false
+  },
+  {
     "id": "isbn13:9781003680468",
     "title": "Interviewing Neuropsychological Rehabilitation: Volume I Beginnings",
     "authors": "Christian Salas",
     "year": "2026",
     "doi": "10.4324/9781003680468",
     "url": "https://physio-book-tracker.pages.dev/books/16cadc72b923ec8a.html",
-    "summary": "",
-    "is_new_edition": false
-  },
-  {
-    "id": "doi:10.57598/r428s1",
-    "title": "Paediatric NEED Assessment Framework 2026: Supplement 1: Declarations of Interests",
-    "authors": "Belgian Health Care Knowledge Centre (KCE)",
-    "year": "2026",
-    "doi": "10.57598/r428s1",
-    "url": "https://physio-book-tracker.pages.dev/books/0a39c44b24e0f56c.html",
     "summary": "",
     "is_new_edition": false
   },
@@ -30,6 +50,16 @@
     "is_new_edition": false
   },
   {
+    "id": "doi:10.57598/r428s1",
+    "title": "Paediatric NEED Assessment Framework 2026: Supplement 1: Declarations of Interests",
+    "authors": "Belgian Health Care Knowledge Centre (KCE)",
+    "year": "2026",
+    "doi": "10.57598/r428s1",
+    "url": "https://physio-book-tracker.pages.dev/books/0a39c44b24e0f56c.html",
+    "summary": "",
+    "is_new_edition": false
+  },
+  {
     "id": "doi:10.2471/b09890",
     "title": "Regional Workshop on Strengthening Paediatric Medicines Ecosystems in the ASEAN Region: report of a WHO meeting, Kuala Lumpur, Malaysia, 11\u201313 May 2026",
     "authors": "World Health Organization",
@@ -37,6 +67,16 @@
     "doi": "10.2471/b09890",
     "url": "https://physio-book-tracker.pages.dev/books/bc4a4a34287bc39c.html",
     "summary": "",
+    "is_new_edition": false
+  },
+  {
+    "id": "isbn13:9783989241770",
+    "title": "Program for developing the psychological competence of future physical rehabilitation specialists: Methodological recommendations",
+    "authors": "V. O. Baltian",
+    "year": "2026",
+    "doi": "10.30890/978-3-98924-177-0.2026",
+    "url": "https://physio-book-tracker.pages.dev/books/22ab72696b917dca.html",
+    "summary": "<jats:p>The methodological recommendations highlight the theoretical and methodological principles of developing psychological competence of future physical rehabilitation specialists, present a program for its development, a structural and functional model of implementation, methodological recommen\u2026",
     "is_new_edition": false
   },
   {
